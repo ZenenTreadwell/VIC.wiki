@@ -86,3 +86,7 @@ As a general user,
 I want to be able to filter the explore page according to popular tags, to show users with similar taste to mine, or to show users with no crossover with mine!
 
 So that I can have more control over how I discover new music
+
+USER ACCOUNT:
+- a profile, where you can see friends, pin your favourite songs, titles and albums, history of listening sessions, maybe common/reoccuring sessions can be pinned if theres like a group who listen to a genre or do album listenings together the reoccuring session/group (the same group could have differently categorized 'sessions' for different purposes) can be pinned and people can see if anyone joins it and join when its active
+- friends list
